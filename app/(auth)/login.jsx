@@ -15,7 +15,6 @@ const Login = () => {
         <Link href="/register" style={styles.link}>
             <ThemedText title={true}>Зареєструватися</ThemedText>
         </Link>
-
     </ThemedView>)
 }
 export default Login
